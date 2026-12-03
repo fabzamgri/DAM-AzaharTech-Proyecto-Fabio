@@ -60,4 +60,20 @@ gitGraph
 - **Visualización contextual (Ctrl + Q):** [Confirmar que la ventana Quick Documentation renderiza el formato correctamente].
 - **Inspección de código (Code Inspect):** [Indicar si se superó con 0 advertencias o qué discrepancias se corrigieron].
 
+## Apartado 4: Integración secuencial de ramas y documentación externa
 
+### 1. Registro de ramas integradas en `main`
+| Rama de trabajo | Contenido incorporado | Tipo de fusión aplicado | Resultado en el IDE |
+| :--- | :--- | :--- | :--- |
+| `feature/documentacion-javadoc` | Javadoc de la clase principal | Fast-Forward / Merge commit | Integración limpia sin conflictos. |
+| `feature/readme` | README.md corporativo en raíz | Merge commit automático | Integración limpia sin colisiones. |
+
+### 2. Estructura aplicada en el README.md corporativo
+- **Información de contexto:** Identificación del reto de software y cliente asignado.
+- **Requisitos de infraestructura:** Especificación del JDK 21 LTS y Apache Maven 3.9+.
+- **Arquitectura de directorios:** Mapa de carpetas respetando el estándar del proyecto.
+- **Instrucciones de compilación:** Guía de construcción automatizada mediante Maven.
+
+### 3. Verificación de compilación en `main`
+- **Resultado de compilación:** Confirmada satisfactoriamente mediante *Build Project* / Maven compile.
+- **Higiene del repositorio:** Ramas temporales eliminadas localmente tras la fusión.
