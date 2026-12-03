@@ -4,6 +4,8 @@ import com.google.zxing.qrcode.QRCodeWriter;
 
 public class GeneradorQRCaminas {
 
+    private int NIVEL_SEGURIDAD = 1;
+
     public static void main(String[] args) throws Exception {
         String datosAlumno = "ALUMNO:12004217;CENTRO:IES_EL_CAMINAS;CURSO:1DAM";
 
