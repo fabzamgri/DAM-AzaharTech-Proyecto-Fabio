@@ -77,3 +77,41 @@ gitGraph
 ### 3. Verificación de compilación en `main`
 - **Resultado de compilación:** Confirmada satisfactoriamente mediante *Build Project* / Maven compile.
 - **Higiene del repositorio:** Ramas temporales eliminadas localmente tras la fusión.
+
+
+## Apartado 5: Versionado semántico, higiene y release
+
+### 1. Decisión técnica de versión
+| Parámetro | Valor asignado | Justificación técnica |
+| :--- | :--- | :--- |
+| **Versión oficial publicada** | `0.4.0` | Cierre del Sprint 4: incorporación de clases de dominio y Javadoc de API pública. |
+| **Identificador SemVer** | Incremento `MINOR` | Ampliación funcional manteniendo compatibilidad hacia atrás. |
+| **Etiqueta de Git** | `v0.4.0-sprint4` | Tag anotado con autoría, fecha y mensaje formal de entrega. |
+
+### 2. Informe de higiene técnica del repositorio
+| Elemento verificado | Estado de exclusión | Criterio de aseguramiento de calidad |
+| :--- | :---: | :--- |
+| Directorio `target/` | Conforme | Verificado que ningún binario `.class` está versionado en Git. |
+| Configuración local `.idea/` y `*.iml` | Conforme | Parámetros específicos del entorno personal ignorados. |
+| Limpieza de ramas temporales | Conforme | Rama `feature/preparar-release` eliminada tras su fusión. |
+
+### 3. Publicación del artefacto distribuible
+- **Artefacto empaquetado:** `target/[nombre-proyecto]-0.4.0.jar` mediante `mvn clean package`.
+- **Publicación en GitHub Releases:** Release oficial creada asociando la etiqueta `v0.4.0-sprint4` con el archivo `.jar` adjunto como binario descargable.
+
+---
+
+## Apartado 6: Acta de cierre técnico del Sprint 4
+
+| Hito técnico del Sprint 4 | Criterio de evaluación | Estado verificado |
+| :--- | :--- | :---: |
+| **Aislamiento en ramas** | Uso sistemático de ramas `feature/` para nuevas tareas | Conforme (Git Log) |
+| **Resolución de conflictos** | Uso del asistente visual de 3 paneles en IntelliJ IDEA | Conforme (Apartado 2) |
+| **Documentación de API** | Javadoc formal con `@param`, `@return` y `@throws` | Conforme (Apartado 3) |
+| **Documentación externa** | `README.md` corporativo y `CHANGELOG.md` en raíz | Conforme (Apartado 4) |
+| **Release oficial** | Tag anotado `v0.4.0-sprint4` y binario publicado en GitHub | Conforme (Apartado 5) |
+
+- **Desarrollador responsable:** [Nombre del Alumno]
+- **Auditor técnico asignado:** [Nombre del Compañero]
+- **Dictamen técnico final:** APTO para evaluación trimestral del Sprint 4.
+- **Aprendizaje clave del sprint:** [Una frase de síntesis técnica propia].
